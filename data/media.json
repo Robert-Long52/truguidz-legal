@@ -45,6 +45,19 @@
   ],
   "devto": [
     {
+      "title": "Password reset deep links in SwiftUI with Supabase Auth",
+      "description": "Password reset is the flow users hit at the worst moment, and it is the one most often half-built....",
+      "url": "https://dev.to/truoutdoorz/password-reset-deep-links-in-swiftui-with-supabase-auth-4pg2",
+      "published": "2026-11-29T17:45:28Z",
+      "minutes": 3,
+      "tags": [
+        "ios",
+        "swift",
+        "supabase",
+        "tutorial"
+      ]
+    },
+    {
       "title": "Can anyone explain how to actually market your apps cheaply!",
       "description": "I've recently launched two apps plus a media page for outdoor enthusiasts and, as a broke college...",
       "url": "https://dev.to/truoutdoorz/can-anyone-explain-how-to-actually-market-your-apps-cheaply-4oae",
@@ -84,5 +97,5 @@
   ],
   "reddit": [],
   "reddit_user": "",
-  "updated": "2026-11-21T07:05:14Z"
+  "updated": "2026-11-30T08:19:22Z"
 }
