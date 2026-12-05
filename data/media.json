@@ -45,6 +45,18 @@
   ],
   "devto": [
     {
+      "title": "What is the best marketing tactic for my Saas?",
+      "description": "I've recently launched my outdoor software and media brand \"TruOutdoorz\" and have spent the past 4-5...",
+      "url": "https://dev.to/truoutdoorz/what-is-the-best-marketing-tactic-for-my-saas-3ljo",
+      "published": "2026-12-04T21:38:27Z",
+      "minutes": 1,
+      "tags": [
+        "help",
+        "saas",
+        "explainlikeimfive"
+      ]
+    },
+    {
       "title": "Password reset deep links in SwiftUI with Supabase Auth",
       "description": "Password reset is the flow users hit at the worst moment, and it is the one most often half-built....",
       "url": "https://dev.to/truoutdoorz/password-reset-deep-links-in-swiftui-with-supabase-auth-4pg2",
@@ -97,5 +109,5 @@
   ],
   "reddit": [],
   "reddit_user": "",
-  "updated": "2026-11-30T08:19:22Z"
+  "updated": "2026-12-05T07:43:29Z"
 }
